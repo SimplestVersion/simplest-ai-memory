@@ -1,0 +1,708 @@
+{
+  "extraction_log": [
+    {
+      "session_id": 1,
+      "date": "Day 1",
+      "title": "Weekend park tips in Austin",
+      "extraction_prompt_tokens": 366,
+      "raw_llm_json": "{\n  \"city\": \"Austin\",\n  \"dog_name\": \"Biscuit\",\n  \"sister_name\": null,\n  \"food_allergy\": null,\n  \"coffee_order\": null,\n  \"programming_language\": null,\n  \"favorite_band\": null,\n  \"car\": null,\n  \"birthday_month\": \"January\",\n  \"job_title\": null\n}",
+      "extracted_facts": {
+        "city": "Austin",
+        "dog_name": "Biscuit"
+      },
+      "actions": [
+        {
+          "fact_key": "city",
+          "value": "Austin",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        },
+        {
+          "fact_key": "dog_name",
+          "value": "Biscuit",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "Day 5",
+      "title": "Dinner ideas for my sister visiting",
+      "extraction_prompt_tokens": 364,
+      "raw_llm_json": "{\n  \"sister_name\": \"Maya\",\n  \"food_allergy\": \"peanuts\",\n  \"mushroom_risotto\": \"awesome\"\n}",
+      "extracted_facts": {
+        "sister_name": "Maya",
+        "food_allergy": "peanuts"
+      },
+      "actions": [
+        {
+          "fact_key": "sister_name",
+          "value": "Maya",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        },
+        {
+          "fact_key": "food_allergy",
+          "value": "peanuts",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "Day 9",
+      "title": "Side project stack and morning fuel",
+      "extraction_prompt_tokens": 359,
+      "raw_llm_json": "{\n  \"food_allergy\": \"\",\n  \"city\": \"\",\n  \"sister_name\": \"\",\n  \"dog_name\": \"\",\n  \"coffee_order\": \"oat milk cortado\",\n  \"programming_language\": \"JavaScript\",\n  \"favorite_band\": \"\",\n  \"car\": \"\",\n  \"birthday_month\": \"\",\n  \"job_title\": \"\"\n}",
+      "extracted_facts": {
+        "coffee_order": "oat milk cortado",
+        "programming_language": "JavaScript"
+      },
+      "actions": [
+        {
+          "fact_key": "coffee_order",
+          "value": "oat milk cortado",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        },
+        {
+          "fact_key": "programming_language",
+          "value": "JavaScript",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "Day 14",
+      "title": "Road trip playlist and trunk packing",
+      "extraction_prompt_tokens": 351,
+      "raw_llm_json": "{\n  \"car\": \"silver Honda Civic\",\n  \"favorite_band\": \"Khruangbin\"\n}",
+      "extracted_facts": {
+        "car": "silver Honda Civic",
+        "favorite_band": "Khruangbin"
+      },
+      "actions": [
+        {
+          "fact_key": "car",
+          "value": "silver Honda Civic",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        },
+        {
+          "fact_key": "favorite_band",
+          "value": "Khruangbin",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        }
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "Day 19",
+      "title": "Portfolio polish and birthday trip brainstorm",
+      "extraction_prompt_tokens": 349,
+      "raw_llm_json": "{\n  \"job_title\": \"junior graphic designer\",\n  \"birthday_month\": \"October\"\n}",
+      "extracted_facts": {
+        "job_title": "junior graphic designer",
+        "birthday_month": "October"
+      },
+      "actions": [
+        {
+          "fact_key": "job_title",
+          "value": "junior graphic designer",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        },
+        {
+          "fact_key": "birthday_month",
+          "value": "October",
+          "overwrite_action": "ADD",
+          "append_action": "ADD"
+        }
+      ]
+    },
+    {
+      "session_id": 6,
+      "date": "Day 25",
+      "title": "Packing checklists and moving stress",
+      "extraction_prompt_tokens": 322,
+      "raw_llm_json": "{\n  \"city\": \"\",\n  \"sister_name\": \"\",\n  \"food_allergy\": \"\",\n  \"coffee_order\": \"\",\n  \"programming_language\": \"\",\n  \"favorite_band\": \"\",\n  \"car\": \"\",\n  \"birthday_month\": \"\",\n  \"job_title\": \"\"\n}",
+      "extracted_facts": {},
+      "actions": []
+    },
+    {
+      "session_id": 7,
+      "date": "Day 31",
+      "title": "Settling into the new city",
+      "extraction_prompt_tokens": 319,
+      "raw_llm_json": "{\n  \"city\": \"Portland, Oregon\",\n  \"car\": \"\",\n  \"sister_name\": \"\",\n  \"food_allergy\": \"\",\n  \"coffee_order\": \"\",\n  \"programming_language\": \"\",\n  \"favorite_band\": \"\",\n  \"dog_name\": \"\",\n  \"birthday_month\": \"\",\n  \"job_title\": \"\"\n}",
+      "extracted_facts": {
+        "city": "Portland, Oregon"
+      },
+      "actions": [
+        {
+          "fact_key": "city",
+          "value": "Portland, Oregon",
+          "overwrite_action": "UPDATE",
+          "append_action": "APPEND_CONFLICT"
+        }
+      ]
+    },
+    {
+      "session_id": 8,
+      "date": "Day 38",
+      "title": "Allergist news and a new coding stack",
+      "extraction_prompt_tokens": 338,
+      "raw_llm_json": "{\n  \"dog_name\": null,\n  \"city\": null,\n  \"sister_name\": null,\n  \"food_allergy\": \"peanuts\",\n  \"coffee_order\": null,\n  \"programming_language\": \"Rust\",\n  \"favorite_band\": null,\n  \"car\": null,\n  \"birthday_month\": null,\n  \"job_title\": null\n}",
+      "extracted_facts": {
+        "food_allergy": "peanuts",
+        "programming_language": "Rust"
+      },
+      "actions": [
+        {
+          "fact_key": "food_allergy",
+          "value": "peanuts",
+          "overwrite_action": "NOOP",
+          "append_action": "NOOP"
+        },
+        {
+          "fact_key": "programming_language",
+          "value": "Rust",
+          "overwrite_action": "UPDATE",
+          "append_action": "APPEND_CONFLICT"
+        }
+      ]
+    },
+    {
+      "session_id": 9,
+      "date": "Day 44",
+      "title": "New car setup for rainy weekends",
+      "extraction_prompt_tokens": 318,
+      "raw_llm_json": "{\n  \"car\": \"green Subaru Forester\",\n  \"go-to_coffee_drink_order\": \"all-weather mats\"\n}",
+      "extracted_facts": {
+        "car": "green Subaru Forester"
+      },
+      "actions": [
+        {
+          "fact_key": "car",
+          "value": "green Subaru Forester",
+          "overwrite_action": "UPDATE",
+          "append_action": "APPEND_CONFLICT"
+        }
+      ]
+    },
+    {
+      "session_id": 10,
+      "date": "Day 50",
+      "title": "First week in a brand new role",
+      "extraction_prompt_tokens": 317,
+      "raw_llm_json": "{\n  \"job_title\": \"product manager\"\n}",
+      "extracted_facts": {
+        "job_title": "product manager"
+      },
+      "actions": [
+        {
+          "fact_key": "job_title",
+          "value": "product manager",
+          "overwrite_action": "UPDATE",
+          "append_action": "APPEND_CONFLICT"
+        }
+      ]
+    }
+  ],
+  "overwrite_store": {
+    "active_notes": [
+      {
+        "id": 2,
+        "fact_key": "dog_name",
+        "value": "Biscuit",
+        "session_id": 1
+      },
+      {
+        "id": 3,
+        "fact_key": "sister_name",
+        "value": "Maya",
+        "session_id": 2
+      },
+      {
+        "id": 4,
+        "fact_key": "food_allergy",
+        "value": "peanuts",
+        "session_id": 2
+      },
+      {
+        "id": 5,
+        "fact_key": "coffee_order",
+        "value": "oat milk cortado",
+        "session_id": 3
+      },
+      {
+        "id": 8,
+        "fact_key": "favorite_band",
+        "value": "Khruangbin",
+        "session_id": 4
+      },
+      {
+        "id": 10,
+        "fact_key": "birthday_month",
+        "value": "October",
+        "session_id": 5
+      },
+      {
+        "id": 11,
+        "fact_key": "city",
+        "value": "Portland, Oregon",
+        "session_id": 7
+      },
+      {
+        "id": 12,
+        "fact_key": "programming_language",
+        "value": "Rust",
+        "session_id": 8
+      },
+      {
+        "id": 13,
+        "fact_key": "car",
+        "value": "green Subaru Forester",
+        "session_id": 9
+      },
+      {
+        "id": 14,
+        "fact_key": "job_title",
+        "value": "product manager",
+        "session_id": 10
+      }
+    ],
+    "all_notes": [
+      {
+        "id": 1,
+        "fact_key": "city",
+        "value": "Austin",
+        "session_id": 1,
+        "active": false
+      },
+      {
+        "id": 2,
+        "fact_key": "dog_name",
+        "value": "Biscuit",
+        "session_id": 1,
+        "active": true
+      },
+      {
+        "id": 3,
+        "fact_key": "sister_name",
+        "value": "Maya",
+        "session_id": 2,
+        "active": true
+      },
+      {
+        "id": 4,
+        "fact_key": "food_allergy",
+        "value": "peanuts",
+        "session_id": 2,
+        "active": true
+      },
+      {
+        "id": 5,
+        "fact_key": "coffee_order",
+        "value": "oat milk cortado",
+        "session_id": 3,
+        "active": true
+      },
+      {
+        "id": 6,
+        "fact_key": "programming_language",
+        "value": "JavaScript",
+        "session_id": 3,
+        "active": false
+      },
+      {
+        "id": 7,
+        "fact_key": "car",
+        "value": "silver Honda Civic",
+        "session_id": 4,
+        "active": false
+      },
+      {
+        "id": 8,
+        "fact_key": "favorite_band",
+        "value": "Khruangbin",
+        "session_id": 4,
+        "active": true
+      },
+      {
+        "id": 9,
+        "fact_key": "job_title",
+        "value": "junior graphic designer",
+        "session_id": 5,
+        "active": false
+      },
+      {
+        "id": 10,
+        "fact_key": "birthday_month",
+        "value": "October",
+        "session_id": 5,
+        "active": true
+      },
+      {
+        "id": 11,
+        "fact_key": "city",
+        "value": "Portland, Oregon",
+        "session_id": 7,
+        "active": true
+      },
+      {
+        "id": 12,
+        "fact_key": "programming_language",
+        "value": "Rust",
+        "session_id": 8,
+        "active": true
+      },
+      {
+        "id": 13,
+        "fact_key": "car",
+        "value": "green Subaru Forester",
+        "session_id": 9,
+        "active": true
+      },
+      {
+        "id": 14,
+        "fact_key": "job_title",
+        "value": "product manager",
+        "session_id": 10,
+        "active": true
+      }
+    ],
+    "audit_log": [
+      {
+        "id": 1,
+        "session_id": 1,
+        "action": "ADD",
+        "fact_key": "city",
+        "old_value": null,
+        "new_value": "Austin"
+      },
+      {
+        "id": 2,
+        "session_id": 1,
+        "action": "ADD",
+        "fact_key": "dog_name",
+        "old_value": null,
+        "new_value": "Biscuit"
+      },
+      {
+        "id": 3,
+        "session_id": 2,
+        "action": "ADD",
+        "fact_key": "sister_name",
+        "old_value": null,
+        "new_value": "Maya"
+      },
+      {
+        "id": 4,
+        "session_id": 2,
+        "action": "ADD",
+        "fact_key": "food_allergy",
+        "old_value": null,
+        "new_value": "peanuts"
+      },
+      {
+        "id": 5,
+        "session_id": 3,
+        "action": "ADD",
+        "fact_key": "coffee_order",
+        "old_value": null,
+        "new_value": "oat milk cortado"
+      },
+      {
+        "id": 6,
+        "session_id": 3,
+        "action": "ADD",
+        "fact_key": "programming_language",
+        "old_value": null,
+        "new_value": "JavaScript"
+      },
+      {
+        "id": 7,
+        "session_id": 4,
+        "action": "ADD",
+        "fact_key": "car",
+        "old_value": null,
+        "new_value": "silver Honda Civic"
+      },
+      {
+        "id": 8,
+        "session_id": 4,
+        "action": "ADD",
+        "fact_key": "favorite_band",
+        "old_value": null,
+        "new_value": "Khruangbin"
+      },
+      {
+        "id": 9,
+        "session_id": 5,
+        "action": "ADD",
+        "fact_key": "job_title",
+        "old_value": null,
+        "new_value": "junior graphic designer"
+      },
+      {
+        "id": 10,
+        "session_id": 5,
+        "action": "ADD",
+        "fact_key": "birthday_month",
+        "old_value": null,
+        "new_value": "October"
+      },
+      {
+        "id": 11,
+        "session_id": 7,
+        "action": "UPDATE",
+        "fact_key": "city",
+        "old_value": "Austin",
+        "new_value": "Portland, Oregon"
+      },
+      {
+        "id": 12,
+        "session_id": 8,
+        "action": "UPDATE",
+        "fact_key": "programming_language",
+        "old_value": "JavaScript",
+        "new_value": "Rust"
+      },
+      {
+        "id": 13,
+        "session_id": 9,
+        "action": "UPDATE",
+        "fact_key": "car",
+        "old_value": "silver Honda Civic",
+        "new_value": "green Subaru Forester"
+      },
+      {
+        "id": 14,
+        "session_id": 10,
+        "action": "UPDATE",
+        "fact_key": "job_title",
+        "old_value": "junior graphic designer",
+        "new_value": "product manager"
+      }
+    ]
+  },
+  "manage_memory_demo": {
+    "fact_key": "food_allergy",
+    "question": "What food am I currently allergic to?",
+    "before_note": "peanuts",
+    "before_answer": "You are currently allergic to peanuts.",
+    "before_correct": false,
+    "after_note": "shellfish",
+    "after_answer": "You are currently allergic to shellfish.",
+    "after_correct": true,
+    "prompt_tokens": 78
+  },
+  "append_store": {
+    "active_notes": [
+      {
+        "id": 1,
+        "fact_key": "city",
+        "value": "Austin",
+        "session_id": 1
+      },
+      {
+        "id": 2,
+        "fact_key": "dog_name",
+        "value": "Biscuit",
+        "session_id": 1
+      },
+      {
+        "id": 3,
+        "fact_key": "sister_name",
+        "value": "Maya",
+        "session_id": 2
+      },
+      {
+        "id": 4,
+        "fact_key": "food_allergy",
+        "value": "peanuts",
+        "session_id": 2
+      },
+      {
+        "id": 5,
+        "fact_key": "coffee_order",
+        "value": "oat milk cortado",
+        "session_id": 3
+      },
+      {
+        "id": 6,
+        "fact_key": "programming_language",
+        "value": "JavaScript",
+        "session_id": 3
+      },
+      {
+        "id": 7,
+        "fact_key": "car",
+        "value": "silver Honda Civic",
+        "session_id": 4
+      },
+      {
+        "id": 8,
+        "fact_key": "favorite_band",
+        "value": "Khruangbin",
+        "session_id": 4
+      },
+      {
+        "id": 9,
+        "fact_key": "job_title",
+        "value": "junior graphic designer",
+        "session_id": 5
+      },
+      {
+        "id": 10,
+        "fact_key": "birthday_month",
+        "value": "October",
+        "session_id": 5
+      },
+      {
+        "id": 11,
+        "fact_key": "city",
+        "value": "Portland, Oregon",
+        "session_id": 7
+      },
+      {
+        "id": 12,
+        "fact_key": "programming_language",
+        "value": "Rust",
+        "session_id": 8
+      },
+      {
+        "id": 13,
+        "fact_key": "car",
+        "value": "green Subaru Forester",
+        "session_id": 9
+      },
+      {
+        "id": 14,
+        "fact_key": "job_title",
+        "value": "product manager",
+        "session_id": 10
+      }
+    ],
+    "audit_log": [
+      {
+        "id": 1,
+        "session_id": 1,
+        "action": "ADD",
+        "fact_key": "city",
+        "old_value": null,
+        "new_value": "Austin"
+      },
+      {
+        "id": 2,
+        "session_id": 1,
+        "action": "ADD",
+        "fact_key": "dog_name",
+        "old_value": null,
+        "new_value": "Biscuit"
+      },
+      {
+        "id": 3,
+        "session_id": 2,
+        "action": "ADD",
+        "fact_key": "sister_name",
+        "old_value": null,
+        "new_value": "Maya"
+      },
+      {
+        "id": 4,
+        "session_id": 2,
+        "action": "ADD",
+        "fact_key": "food_allergy",
+        "old_value": null,
+        "new_value": "peanuts"
+      },
+      {
+        "id": 5,
+        "session_id": 3,
+        "action": "ADD",
+        "fact_key": "coffee_order",
+        "old_value": null,
+        "new_value": "oat milk cortado"
+      },
+      {
+        "id": 6,
+        "session_id": 3,
+        "action": "ADD",
+        "fact_key": "programming_language",
+        "old_value": null,
+        "new_value": "JavaScript"
+      },
+      {
+        "id": 7,
+        "session_id": 4,
+        "action": "ADD",
+        "fact_key": "car",
+        "old_value": null,
+        "new_value": "silver Honda Civic"
+      },
+      {
+        "id": 8,
+        "session_id": 4,
+        "action": "ADD",
+        "fact_key": "favorite_band",
+        "old_value": null,
+        "new_value": "Khruangbin"
+      },
+      {
+        "id": 9,
+        "session_id": 5,
+        "action": "ADD",
+        "fact_key": "job_title",
+        "old_value": null,
+        "new_value": "junior graphic designer"
+      },
+      {
+        "id": 10,
+        "session_id": 5,
+        "action": "ADD",
+        "fact_key": "birthday_month",
+        "old_value": null,
+        "new_value": "October"
+      },
+      {
+        "id": 11,
+        "session_id": 7,
+        "action": "APPEND_CONFLICT",
+        "fact_key": "city",
+        "old_value": "Austin",
+        "new_value": "Portland, Oregon"
+      },
+      {
+        "id": 12,
+        "session_id": 8,
+        "action": "APPEND_CONFLICT",
+        "fact_key": "programming_language",
+        "old_value": "JavaScript",
+        "new_value": "Rust"
+      },
+      {
+        "id": 13,
+        "session_id": 9,
+        "action": "APPEND_CONFLICT",
+        "fact_key": "car",
+        "old_value": "silver Honda Civic",
+        "new_value": "green Subaru Forester"
+      },
+      {
+        "id": 14,
+        "session_id": 10,
+        "action": "APPEND_CONFLICT",
+        "fact_key": "job_title",
+        "old_value": "junior graphic designer",
+        "new_value": "product manager"
+      }
+    ]
+  }
+}

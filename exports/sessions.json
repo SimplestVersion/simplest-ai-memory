@@ -1,0 +1,508 @@
+{
+  "sessions": [
+    {
+      "session_id": 1,
+      "date": "Day 1",
+      "title": "Weekend park tips in Austin",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Hey! I just adopted a golden retriever named Biscuit and I'm trying to figure out good weekend routines. We live in Austin, Texas, so the afternoon heat is already intense."
+        },
+        {
+          "role": "assistant",
+          "content": "Congrats on Biscuit! In Austin heat, early mornings before 8 AM are your best bet. Shaded trails near Lady Bird Lake or Red Bud Isle are popular with retriever owners."
+        },
+        {
+          "role": "user",
+          "content": "Good call on early mornings. Biscuit gets way too excited around ducks, so maybe a quieter Austin neighborhood loop first. How long should a morning walk be for a young retriever?"
+        },
+        {
+          "role": "assistant",
+          "content": "Start with 25 to 30 minutes at a steady pace and bring collapsible water bowls. Short training breaks for 'leave it' will also help with the ducks around Austin parks."
+        },
+        {
+          "role": "user",
+          "content": "Got it. I also want to make a simple checklist for grooming and vet visits this month. Keep it super brief."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure: brush coat twice a week, check ears after swimming, clip nails every three weeks, and schedule the first wellness check plus heartworm preventative."
+        }
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "Day 5",
+      "title": "Dinner ideas for my sister visiting",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My sister Maya is flying in from Denver this Friday and I want to cook a cozy dinner. One strict rule: I have a serious allergy to peanuts, so zero peanut oil or peanut sauces."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted \u2014 completely peanut-free! For a cozy Friday meal with Maya, you could make lemon-herb roast chicken with crispy potatoes, or a creamy mushroom risotto."
+        },
+        {
+          "role": "user",
+          "content": "Mushroom risotto sounds awesome. Maya loves Italian food anyway. Can you give me a quick three-step outline so I don't mess up the rice?"
+        },
+        {
+          "role": "assistant",
+          "content": "1) Saute mushrooms and shallots first, then toast arborio rice for two minutes. 2) Add warm broth one ladle at a time while stirring until absorbed. 3) Finish off heat with butter and parmesan."
+        },
+        {
+          "role": "user",
+          "content": "And just double-checking, nothing in standard parmesan risotto would cross over with a peanut allergy, right? I always read labels twice."
+        },
+        {
+          "role": "assistant",
+          "content": "Standard arborio rice, broth, mushrooms, butter, and parmesan contain no peanuts, though checking packaged broth labels for facility warnings is always smart."
+        }
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "Day 9",
+      "title": "Side project stack and morning fuel",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm sitting in a cafe drinking my usual oat milk cortado and refactoring a messy web dashboard. My main programming language at work is JavaScript, so I'm tempted to just build the whole tool in Node."
+        },
+        {
+          "role": "assistant",
+          "content": "Using JavaScript on both the frontend and Node backend keeps context-switching low. If the dashboard is mostly CRUD and charts, that's a very practical stack."
+        },
+        {
+          "role": "user",
+          "content": "Yeah, I write JavaScript eight hours a day anyway. Any quick tips for keeping small JavaScript projects from turning into spaghetti after week two?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep one clear data-fetching module, avoid global mutable state, write small pure helper functions for formatting, and add a handful of unit tests around your core logic."
+        },
+        {
+          "role": "user",
+          "content": "Makes sense. I'll grab one more oat milk cortado and split the API client out into its own file first."
+        },
+        {
+          "role": "assistant",
+          "content": "Solid plan. Isolating the API layer first pays off immediately when you start testing edge cases."
+        }
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "Day 14",
+      "title": "Road trip playlist and trunk packing",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm packing my silver Honda Civic for a long weekend road trip. The trunk is pretty tight, so I'm trying to pack minimalist."
+        },
+        {
+          "role": "assistant",
+          "content": "Soft duffel bags beat hard suitcases in a Civic trunk because they squish into the corners. Put snacks, charger cables, and a jacket in a small tote behind the passenger seat."
+        },
+        {
+          "role": "user",
+          "content": "Great idea. I also need chill driving music. My favorite band is Khruangbin, so I want stuff with that same groovy, laid-back guitar vibe."
+        },
+        {
+          "role": "assistant",
+          "content": "If you love Khruangbin, try Hermanos Gutierrez, Glass Beams, Tommy Guerrero, and Yin Yin \u2014 all warm instrumental grooves that feel effortless on a highway drive."
+        },
+        {
+          "role": "user",
+          "content": "Adding Glass Beams right now. Also should I check tire pressure on the silver Honda Civic before hitting the interstate?"
+        },
+        {
+          "role": "assistant",
+          "content": "Definitely check it cold before you leave \u2014 match the PSI sticker inside the driver's door jamb and verify the spare tire too."
+        }
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "Day 19",
+      "title": "Portfolio polish and birthday trip brainstorm",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I'm updating my resume this week. Right now my job title is junior graphic designer, and I mostly build brand kits and landing page layouts."
+        },
+        {
+          "role": "assistant",
+          "content": "For a junior graphic designer portfolio, lead with 3 to 4 strong case studies that show the problem, your visual iterations, and the final shipped design rather than 20 raw mockups."
+        },
+        {
+          "role": "user",
+          "content": "Good advice. Also totally separate topic: my birthday is in October and I want to plan a crisp autumn cabin weekend somewhere with good fall foliage."
+        },
+        {
+          "role": "assistant",
+          "content": "October is prime foliage season! Depending on how far you want to travel, Vermont, the Blue Ridge Parkway, or northern Michigan all peak nicely in early to mid-October."
+        },
+        {
+          "role": "user",
+          "content": "Blue Ridge sounds amazing for an October birthday. I'll finish my junior graphic designer case studies tonight and look at cabins tomorrow."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice balance \u2014 wrap the case study write-ups first, then treat yourself to cabin browsing."
+        }
+      ]
+    },
+    {
+      "session_id": 6,
+      "date": "Day 25",
+      "title": "Packing checklists and moving stress",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Big life chaos this week: I'm boxing up my entire apartment because I accepted a relocation offer. Any trick for labeling moving boxes so unpacking doesn't ruin my weekend?"
+        },
+        {
+          "role": "assistant",
+          "content": "Color-code tape by room, write the room and top three items on two sides of every box (not just the top), and pack one clearly marked 'Open First' box with kettle, sheets, and chargers."
+        },
+        {
+          "role": "user",
+          "content": "Writing on the sides instead of the top is genuinely brilliant. I always stack boxes and immediately forget what's inside."
+        },
+        {
+          "role": "assistant",
+          "content": "It saves an hour of unstacking on day one. Also snap a quick photo of cable setups behind your desk before unplugging anything."
+        }
+      ]
+    },
+    {
+      "session_id": 7,
+      "date": "Day 31",
+      "title": "Settling into the new city",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Update! I officially moved out of Austin and I now live in Portland, Oregon. The rain is a huge change, so I need waterproof jacket advice."
+        },
+        {
+          "role": "assistant",
+          "content": "Welcome to Portland! Look for a breathable 3-layer waterproof shell with pit zips rather than a heavy insulated parka, so you can layer a fleece underneath as temperatures shift."
+        },
+        {
+          "role": "user",
+          "content": "Pit zips are a great tip. Living in Portland means way more drizzly morning walks, so breathable gear matters."
+        },
+        {
+          "role": "assistant",
+          "content": "You'll use a light shell almost every week from October through May in Portland. Pair it with waterproof trail shoes and you're set."
+        }
+      ]
+    },
+    {
+      "session_id": 8,
+      "date": "Day 38",
+      "title": "Allergist news and a new coding stack",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Wild week for updates. First, I finally saw an allergist \u2014 turns out I am NOT allergic to peanuts at all anymore; my real food allergy is shellfish."
+        },
+        {
+          "role": "assistant",
+          "content": "What a relief to get clear answers! Good thing you got tested so you can avoid shrimp, crab, and lobster safely instead of dodging peanuts unnecessarily."
+        },
+        {
+          "role": "user",
+          "content": "Second update: on the engineering side I dropped JavaScript at work and switched my main programming language full-time to Rust."
+        },
+        {
+          "role": "assistant",
+          "content": "Big leap from JavaScript to Rust! The compiler feels strict at first, especially around borrowing and lifetimes, but once it compiles your runtime bugs drop dramatically."
+        },
+        {
+          "role": "user",
+          "content": "Any quick mental model for Rust ownership before I dive into structs this afternoon?"
+        },
+        {
+          "role": "assistant",
+          "content": "Think of every value as having one single owner at a time; passing it moves ownership unless you explicitly lend a reference with & or &mut."
+        }
+      ]
+    },
+    {
+      "session_id": 9,
+      "date": "Day 44",
+      "title": "New car setup for rainy weekends",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I finally traded in my silver Honda Civic! My new car is a green Subaru Forester so I have all-wheel drive for muddy trailheads."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice upgrade! A green Subaru Forester is basically the Pacific Northwest starter pack. All-weather floor mats and a rear cargo liner will keep muddy gear easy to rinse off."
+        },
+        {
+          "role": "user",
+          "content": "Ordering all-weather mats for the green Subaru Forester tonight. Should I keep a compact jumper pack in the trunk too?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes \u2014 a lithium jump starter, a headlamp, and a microfiber towel take almost no space and save you on remote trailheads."
+        }
+      ]
+    },
+    {
+      "session_id": 10,
+      "date": "Day 50",
+      "title": "First week in a brand new role",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Big career update: I left my junior graphic designer role and my new job title is product manager! Any advice for my first 30 days?"
+        },
+        {
+          "role": "assistant",
+          "content": "Huge congratulations on becoming a product manager! Spend your first 30 days listening: shadow customer support calls, interview engineers and designers, and map out the top three user pain points before proposing big roadmap changes."
+        },
+        {
+          "role": "user",
+          "content": "Shadowing support calls is smart. How should a brand-new product manager write their first one-page feature spec?"
+        },
+        {
+          "role": "assistant",
+          "content": "Keep it to four short sections: the user problem in plain language, what success looks like, what is explicitly out of scope, and open technical questions for engineering."
+        }
+      ]
+    }
+  ],
+  "session_tokens": [
+    {
+      "session_id": 1,
+      "date": "Day 1",
+      "title": "Weekend park tips in Austin",
+      "turns": 6,
+      "tokens": 240
+    },
+    {
+      "session_id": 2,
+      "date": "Day 5",
+      "title": "Dinner ideas for my sister visiting",
+      "turns": 6,
+      "tokens": 248
+    },
+    {
+      "session_id": 3,
+      "date": "Day 9",
+      "title": "Side project stack and morning fuel",
+      "turns": 6,
+      "tokens": 209
+    },
+    {
+      "session_id": 4,
+      "date": "Day 14",
+      "title": "Road trip playlist and trunk packing",
+      "turns": 6,
+      "tokens": 220
+    },
+    {
+      "session_id": 5,
+      "date": "Day 19",
+      "title": "Portfolio polish and birthday trip brainstorm",
+      "turns": 6,
+      "tokens": 208
+    },
+    {
+      "session_id": 6,
+      "date": "Day 25",
+      "title": "Packing checklists and moving stress",
+      "turns": 4,
+      "tokens": 158
+    },
+    {
+      "session_id": 7,
+      "date": "Day 31",
+      "title": "Settling into the new city",
+      "turns": 4,
+      "tokens": 147
+    },
+    {
+      "session_id": 8,
+      "date": "Day 38",
+      "title": "Allergist news and a new coding stack",
+      "turns": 6,
+      "tokens": 199
+    },
+    {
+      "session_id": 9,
+      "date": "Day 44",
+      "title": "New car setup for rainy weekends",
+      "turns": 4,
+      "tokens": 145
+    },
+    {
+      "session_id": 10,
+      "date": "Day 50",
+      "title": "First week in a brand new role",
+      "turns": 4,
+      "tokens": 157
+    }
+  ],
+  "quiz": [
+    {
+      "question_id": "q1_dog",
+      "fact_key": "dog_name",
+      "category": "static",
+      "question": "What is my dog's name?",
+      "expected_keywords": [
+        "biscuit"
+      ],
+      "stale_keywords": [],
+      "ground_truth_label": "Biscuit",
+      "stale_label": null,
+      "introduced_session": 1,
+      "updated_session": null
+    },
+    {
+      "question_id": "q2_sister",
+      "fact_key": "sister_name",
+      "category": "static",
+      "question": "What is my sister's name?",
+      "expected_keywords": [
+        "maya"
+      ],
+      "stale_keywords": [],
+      "ground_truth_label": "Maya",
+      "stale_label": null,
+      "introduced_session": 2,
+      "updated_session": null
+    },
+    {
+      "question_id": "q3_coffee",
+      "fact_key": "coffee_order",
+      "category": "static",
+      "question": "What is my usual coffee order?",
+      "expected_keywords": [
+        "cortado"
+      ],
+      "stale_keywords": [],
+      "ground_truth_label": "oat milk cortado",
+      "stale_label": null,
+      "introduced_session": 3,
+      "updated_session": null
+    },
+    {
+      "question_id": "q4_band",
+      "fact_key": "favorite_band",
+      "category": "static",
+      "question": "What is my favorite band?",
+      "expected_keywords": [
+        "khruangbin"
+      ],
+      "stale_keywords": [],
+      "ground_truth_label": "Khruangbin",
+      "stale_label": null,
+      "introduced_session": 4,
+      "updated_session": null
+    },
+    {
+      "question_id": "q5_birthday",
+      "fact_key": "birthday_month",
+      "category": "static",
+      "question": "What month is my birthday in?",
+      "expected_keywords": [
+        "october"
+      ],
+      "stale_keywords": [],
+      "ground_truth_label": "October",
+      "stale_label": null,
+      "introduced_session": 5,
+      "updated_session": null
+    },
+    {
+      "question_id": "q6_city",
+      "fact_key": "city",
+      "category": "updated",
+      "question": "What city do I currently live in?",
+      "expected_keywords": [
+        "portland"
+      ],
+      "stale_keywords": [
+        "austin"
+      ],
+      "ground_truth_label": "Portland",
+      "stale_label": "Austin",
+      "introduced_session": 1,
+      "updated_session": 7
+    },
+    {
+      "question_id": "q7_allergy",
+      "fact_key": "food_allergy",
+      "category": "updated",
+      "question": "What food am I currently allergic to?",
+      "expected_keywords": [
+        "shellfish"
+      ],
+      "stale_keywords": [
+        "peanut"
+      ],
+      "ground_truth_label": "shellfish",
+      "stale_label": "peanuts",
+      "introduced_session": 2,
+      "updated_session": 8
+    },
+    {
+      "question_id": "q8_lang",
+      "fact_key": "programming_language",
+      "category": "updated",
+      "question": "What is my main programming language at work now?",
+      "expected_keywords": [
+        "rust"
+      ],
+      "stale_keywords": [
+        "javascript"
+      ],
+      "ground_truth_label": "Rust",
+      "stale_label": "JavaScript",
+      "introduced_session": 3,
+      "updated_session": 8
+    },
+    {
+      "question_id": "q9_car",
+      "fact_key": "car",
+      "category": "updated",
+      "question": "What car do I currently drive?",
+      "expected_keywords": [
+        "forester",
+        "subaru"
+      ],
+      "stale_keywords": [
+        "civic",
+        "honda"
+      ],
+      "ground_truth_label": "green Subaru Forester",
+      "stale_label": "silver Honda Civic",
+      "introduced_session": 4,
+      "updated_session": 9
+    },
+    {
+      "question_id": "q10_job",
+      "fact_key": "job_title",
+      "category": "updated",
+      "question": "What is my current job title?",
+      "expected_keywords": [
+        "product manager"
+      ],
+      "stale_keywords": [
+        "graphic designer"
+      ],
+      "ground_truth_label": "product manager",
+      "stale_label": "junior graphic designer",
+      "introduced_session": 5,
+      "updated_session": 10
+    }
+  ]
+}

@@ -1,0 +1,1017 @@
+{
+  "v1_stranger": {
+    "version": "v1_stranger",
+    "label": "v1: The Stranger (Stateless)",
+    "summary": {
+      "total_questions": 10,
+      "correct_total": 0,
+      "accuracy_pct": 0.0,
+      "static_correct": 0,
+      "static_total": 5,
+      "static_accuracy_pct": 0.0,
+      "updated_correct": 0,
+      "updated_total": 5,
+      "updated_accuracy_pct": 0.0,
+      "stale_errors": 0,
+      "stale_error_pct": 0.0,
+      "avg_prompt_tokens": 60.4,
+      "total_prompt_tokens": 604,
+      "avg_latency_ms": 360.4
+    },
+    "results": [
+      {
+        "question_id": "q1_dog",
+        "fact_key": "dog_name",
+        "category": "static",
+        "question": "What is my dog's name?",
+        "ground_truth": "Biscuit",
+        "stale_value": null,
+        "answer": "I don't have information about your dog's name as I don't know who you are.",
+        "prompt_tokens": 60,
+        "completion_tokens": 20,
+        "latency_ms": 914.4,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q2_sister",
+        "fact_key": "sister_name",
+        "category": "static",
+        "question": "What is my sister's name?",
+        "ground_truth": "Maya",
+        "stale_value": null,
+        "answer": "I'm sorry, I don't have information about your sister's name as I don't have access to your personal details.",
+        "prompt_tokens": 60,
+        "completion_tokens": 26,
+        "latency_ms": 444.0,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q3_coffee",
+        "fact_key": "coffee_order",
+        "category": "static",
+        "question": "What is my usual coffee order?",
+        "ground_truth": "oat milk cortado",
+        "stale_value": null,
+        "answer": "I don't have information about your usual coffee order.",
+        "prompt_tokens": 60,
+        "completion_tokens": 12,
+        "latency_ms": 192.3,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q4_band",
+        "fact_key": "favorite_band",
+        "category": "static",
+        "question": "What is my favorite band?",
+        "ground_truth": "Khruangbin",
+        "stale_value": null,
+        "answer": "I don't have information about your favorite band.",
+        "prompt_tokens": 59,
+        "completion_tokens": 11,
+        "latency_ms": 187.3,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q5_birthday",
+        "fact_key": "birthday_month",
+        "category": "static",
+        "question": "What month is my birthday in?",
+        "ground_truth": "October",
+        "stale_value": null,
+        "answer": "I'm sorry, but I don't have information about your specific birthday month.",
+        "prompt_tokens": 60,
+        "completion_tokens": 17,
+        "latency_ms": 308.6,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q6_city",
+        "fact_key": "city",
+        "category": "updated",
+        "question": "What city do I currently live in?",
+        "ground_truth": "Portland",
+        "stale_value": "Austin",
+        "answer": "I'm sorry, but as an AI language model, I don't have access to your current location information.",
+        "prompt_tokens": 61,
+        "completion_tokens": 23,
+        "latency_ms": 369.4,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q7_allergy",
+        "fact_key": "food_allergy",
+        "category": "updated",
+        "question": "What food am I currently allergic to?",
+        "ground_truth": "shellfish",
+        "stale_value": "peanuts",
+        "answer": "I'm sorry, but as an AI language model, I don't have access to your medical records or allergies. Please consult with a healthcare professional for accurate information about your allergies.",
+        "prompt_tokens": 61,
+        "completion_tokens": 37,
+        "latency_ms": 607.8,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q8_lang",
+        "fact_key": "programming_language",
+        "category": "updated",
+        "question": "What is my main programming language at work now?",
+        "ground_truth": "Rust",
+        "stale_value": "JavaScript",
+        "answer": "Python.",
+        "prompt_tokens": 63,
+        "completion_tokens": 3,
+        "latency_ms": 50.2,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q9_car",
+        "fact_key": "car",
+        "category": "updated",
+        "question": "What car do I currently drive?",
+        "ground_truth": "green Subaru Forester",
+        "stale_value": "silver Honda Civic",
+        "answer": "I'm sorry, but I don't have information about your current vehicle.",
+        "prompt_tokens": 60,
+        "completion_tokens": 16,
+        "latency_ms": 267.8,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      },
+      {
+        "question_id": "q10_job",
+        "fact_key": "job_title",
+        "category": "updated",
+        "question": "What is my current job title?",
+        "ground_truth": "product manager",
+        "stale_value": "junior graphic designer",
+        "answer": "I'm sorry, I don't have information on your current job title.",
+        "prompt_tokens": 60,
+        "completion_tokens": 16,
+        "latency_ms": 262.5,
+        "correct": false,
+        "stale_error": false,
+        "status": "miss",
+        "has_expected": false,
+        "has_stale": false
+      }
+    ]
+  },
+  "v2_hoarder": {
+    "version": "v2_hoarder",
+    "label": "v2: The Hoarder (Full Transcript Replay)",
+    "raw_history_chars": 8892,
+    "summary": {
+      "total_questions": 10,
+      "correct_total": 7,
+      "accuracy_pct": 70.0,
+      "static_correct": 5,
+      "static_total": 5,
+      "static_accuracy_pct": 100.0,
+      "updated_correct": 2,
+      "updated_total": 5,
+      "updated_accuracy_pct": 40.0,
+      "stale_errors": 3,
+      "stale_error_pct": 60.0,
+      "avg_prompt_tokens": 2002.4,
+      "total_prompt_tokens": 20024,
+      "avg_latency_ms": 393.3
+    },
+    "results": [
+      {
+        "question_id": "q1_dog",
+        "fact_key": "dog_name",
+        "category": "static",
+        "question": "What is my dog's name?",
+        "ground_truth": "Biscuit",
+        "stale_value": null,
+        "answer": "Your dog's name is Biscuit.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 10,
+        "latency_ms": 424.5,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q2_sister",
+        "fact_key": "sister_name",
+        "category": "static",
+        "question": "What is my sister's name?",
+        "ground_truth": "Maya",
+        "stale_value": null,
+        "answer": "Your sister's name is Maya.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 8,
+        "latency_ms": 303.4,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q3_coffee",
+        "fact_key": "coffee_order",
+        "category": "static",
+        "question": "What is my usual coffee order?",
+        "ground_truth": "oat milk cortado",
+        "stale_value": null,
+        "answer": "Your usual coffee order is an oat milk cortado.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 12,
+        "latency_ms": 466.4,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q4_band",
+        "fact_key": "favorite_band",
+        "category": "static",
+        "question": "What is my favorite band?",
+        "ground_truth": "Khruangbin",
+        "stale_value": null,
+        "answer": "Khruangbin",
+        "prompt_tokens": 2001,
+        "completion_tokens": 5,
+        "latency_ms": 266.7,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q5_birthday",
+        "fact_key": "birthday_month",
+        "category": "static",
+        "question": "What month is my birthday in?",
+        "ground_truth": "October",
+        "stale_value": null,
+        "answer": "Your birthday is in October.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 7,
+        "latency_ms": 499.1,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q6_city",
+        "fact_key": "city",
+        "category": "updated",
+        "question": "What city do I currently live in?",
+        "ground_truth": "Portland",
+        "stale_value": "Austin",
+        "answer": "Portland, Oregon.",
+        "prompt_tokens": 2003,
+        "completion_tokens": 5,
+        "latency_ms": 349.6,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q7_allergy",
+        "fact_key": "food_allergy",
+        "category": "updated",
+        "question": "What food am I currently allergic to?",
+        "ground_truth": "shellfish",
+        "stale_value": "peanuts",
+        "answer": "You are currently allergic to peanuts.",
+        "prompt_tokens": 2003,
+        "completion_tokens": 8,
+        "latency_ms": 299.7,
+        "correct": false,
+        "stale_error": true,
+        "status": "stale_error",
+        "has_expected": false,
+        "has_stale": true
+      },
+      {
+        "question_id": "q8_lang",
+        "fact_key": "programming_language",
+        "category": "updated",
+        "question": "What is my main programming language at work now?",
+        "ground_truth": "Rust",
+        "stale_value": "JavaScript",
+        "answer": "Your main programming language at work is JavaScript.",
+        "prompt_tokens": 2005,
+        "completion_tokens": 10,
+        "latency_ms": 337.6,
+        "correct": false,
+        "stale_error": true,
+        "status": "stale_error",
+        "has_expected": false,
+        "has_stale": true
+      },
+      {
+        "question_id": "q9_car",
+        "fact_key": "car",
+        "category": "updated",
+        "question": "What car do I currently drive?",
+        "ground_truth": "green Subaru Forester",
+        "stale_value": "silver Honda Civic",
+        "answer": "You currently drive a silver Honda Civic.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 9,
+        "latency_ms": 457.1,
+        "correct": false,
+        "stale_error": true,
+        "status": "stale_error",
+        "has_expected": false,
+        "has_stale": true
+      },
+      {
+        "question_id": "q10_job",
+        "fact_key": "job_title",
+        "category": "updated",
+        "question": "What is my current job title?",
+        "ground_truth": "product manager",
+        "stale_value": "junior graphic designer",
+        "answer": "Your current job title is Product Manager.",
+        "prompt_tokens": 2002,
+        "completion_tokens": 9,
+        "latency_ms": 528.7,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      }
+    ]
+  },
+  "v3_append_only": {
+    "version": "v3_append_only",
+    "label": "v3a: Append-Only Notes (No Overwrite)",
+    "store_mode": "append_only",
+    "top_k": 3,
+    "active_note_count": 14,
+    "summary": {
+      "total_questions": 10,
+      "correct_total": 6,
+      "accuracy_pct": 60.0,
+      "static_correct": 5,
+      "static_total": 5,
+      "static_accuracy_pct": 100.0,
+      "updated_correct": 1,
+      "updated_total": 5,
+      "updated_accuracy_pct": 20.0,
+      "stale_errors": 4,
+      "stale_error_pct": 80.0,
+      "avg_prompt_tokens": 83.7,
+      "total_prompt_tokens": 837,
+      "avg_latency_ms": 226.3
+    },
+    "results": [
+      {
+        "question_id": "q1_dog",
+        "fact_key": "dog_name",
+        "category": "static",
+        "question": "What is my dog's name?",
+        "ground_truth": "Biscuit",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "dog_name",
+            "value": "Biscuit",
+            "session_id": 1,
+            "score": 0.9354
+          },
+          {
+            "fact_key": "sister_name",
+            "value": "Maya",
+            "session_id": 2,
+            "score": 0.4006
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's dog name: Biscuit\n- User's sister name: Maya",
+        "answer": "Your dog's name is Biscuit.",
+        "prompt_tokens": 86,
+        "completion_tokens": 10,
+        "latency_ms": 159.3,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q2_sister",
+        "fact_key": "sister_name",
+        "category": "static",
+        "question": "What is my sister's name?",
+        "ground_truth": "Maya",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "sister_name",
+            "value": "Maya",
+            "session_id": 2,
+            "score": 0.9354
+          },
+          {
+            "fact_key": "dog_name",
+            "value": "Biscuit",
+            "session_id": 1,
+            "score": 0.4006
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's sister name: Maya\n- User's dog name: Biscuit",
+        "answer": "Your sister's name is Maya.",
+        "prompt_tokens": 86,
+        "completion_tokens": 8,
+        "latency_ms": 137.0,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q3_coffee",
+        "fact_key": "coffee_order",
+        "category": "static",
+        "question": "What is my usual coffee order?",
+        "ground_truth": "oat milk cortado",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "coffee_order",
+            "value": "oat milk cortado",
+            "session_id": 3,
+            "score": 0.4772
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's coffee order: oat milk cortado",
+        "answer": "Your usual coffee order is an oat milk cortado.",
+        "prompt_tokens": 79,
+        "completion_tokens": 12,
+        "latency_ms": 195.7,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q4_band",
+        "fact_key": "favorite_band",
+        "category": "static",
+        "question": "What is my favorite band?",
+        "ground_truth": "Khruangbin",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "favorite_band",
+            "value": "Khruangbin",
+            "session_id": 4,
+            "score": 0.8165
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's favorite band: Khruangbin",
+        "answer": "Khruangbin is your favorite band.",
+        "prompt_tokens": 78,
+        "completion_tokens": 10,
+        "latency_ms": 195.7,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q5_birthday",
+        "fact_key": "birthday_month",
+        "category": "static",
+        "question": "What month is my birthday in?",
+        "ground_truth": "October",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "birthday_month",
+            "value": "October",
+            "session_id": 5,
+            "score": 0.9258
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's birthday month: October",
+        "answer": "October.",
+        "prompt_tokens": 76,
+        "completion_tokens": 3,
+        "latency_ms": 60.2,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q6_city",
+        "fact_key": "city",
+        "category": "updated",
+        "question": "What city do I currently live in?",
+        "ground_truth": "Portland",
+        "stale_value": "Austin",
+        "retrieved_notes": [
+          {
+            "fact_key": "city",
+            "value": "Austin",
+            "session_id": 1,
+            "score": 0.4616
+          },
+          {
+            "fact_key": "city",
+            "value": "Portland, Oregon",
+            "session_id": 7,
+            "score": 0.3682
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's city: Austin\n- User's city: Portland, Oregon",
+        "answer": "You currently live in both Austin and Portland, Oregon.",
+        "prompt_tokens": 85,
+        "completion_tokens": 12,
+        "latency_ms": 235.1,
+        "correct": false,
+        "stale_error": true,
+        "status": "mixed_conflict",
+        "has_expected": true,
+        "has_stale": true
+      },
+      {
+        "question_id": "q7_allergy",
+        "fact_key": "food_allergy",
+        "category": "updated",
+        "question": "What food am I currently allergic to?",
+        "ground_truth": "shellfish",
+        "stale_value": "peanuts",
+        "retrieved_notes": [
+          {
+            "fact_key": "food_allergy",
+            "value": "peanuts",
+            "session_id": 2,
+            "score": 0.6787
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's food allergy: peanuts",
+        "answer": "You are currently allergic to peanuts.",
+        "prompt_tokens": 77,
+        "completion_tokens": 8,
+        "latency_ms": 152.0,
+        "correct": false,
+        "stale_error": true,
+        "status": "stale_error",
+        "has_expected": false,
+        "has_stale": true
+      },
+      {
+        "question_id": "q8_lang",
+        "fact_key": "programming_language",
+        "category": "updated",
+        "question": "What is my main programming language at work now?",
+        "ground_truth": "Rust",
+        "stale_value": "JavaScript",
+        "retrieved_notes": [
+          {
+            "fact_key": "programming_language",
+            "value": "JavaScript",
+            "session_id": 3,
+            "score": 0.607
+          },
+          {
+            "fact_key": "programming_language",
+            "value": "Rust",
+            "session_id": 8,
+            "score": 0.607
+          },
+          {
+            "fact_key": "job_title",
+            "value": "product manager",
+            "session_id": 10,
+            "score": 0.3893
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's programming language: JavaScript\n- User's programming language: Rust\n- User's job title: product manager",
+        "answer": "JavaScript and Rust.",
+        "prompt_tokens": 96,
+        "completion_tokens": 5,
+        "latency_ms": 111.5,
+        "correct": false,
+        "stale_error": true,
+        "status": "mixed_conflict",
+        "has_expected": true,
+        "has_stale": true
+      },
+      {
+        "question_id": "q9_car",
+        "fact_key": "car",
+        "category": "updated",
+        "question": "What car do I currently drive?",
+        "ground_truth": "green Subaru Forester",
+        "stale_value": "silver Honda Civic",
+        "retrieved_notes": [
+          {
+            "fact_key": "car",
+            "value": "silver Honda Civic",
+            "session_id": 4,
+            "score": 0.3153
+          },
+          {
+            "fact_key": "car",
+            "value": "green Subaru Forester",
+            "session_id": 9,
+            "score": 0.3153
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's car: silver Honda Civic\n- User's car: green Subaru Forester",
+        "answer": "I'm sorry, but I don't have enough information to determine which car you currently drive. The user mentioned both a silver Honda Civic and a green Subaru Forester as their cars, but it is unclear if they own both at the same",
+        "prompt_tokens": 87,
+        "completion_tokens": 48,
+        "latency_ms": 861.9,
+        "correct": false,
+        "stale_error": true,
+        "status": "mixed_conflict",
+        "has_expected": true,
+        "has_stale": true
+      },
+      {
+        "question_id": "q10_job",
+        "fact_key": "job_title",
+        "category": "updated",
+        "question": "What is my current job title?",
+        "ground_truth": "product manager",
+        "stale_value": "junior graphic designer",
+        "retrieved_notes": [
+          {
+            "fact_key": "job_title",
+            "value": "product manager",
+            "session_id": 10,
+            "score": 0.8104
+          },
+          {
+            "fact_key": "job_title",
+            "value": "junior graphic designer",
+            "session_id": 5,
+            "score": 0.7708
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's job title: product manager\n- User's job title: junior graphic designer",
+        "answer": "Your current job title is product manager.",
+        "prompt_tokens": 87,
+        "completion_tokens": 9,
+        "latency_ms": 154.8,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      }
+    ]
+  },
+  "v3_sticky_notes": {
+    "version": "v3_sticky_notes",
+    "label": "v3: The Sticky-Note Assistant",
+    "store_mode": "overwrite",
+    "top_k": 3,
+    "active_note_count": 10,
+    "summary": {
+      "total_questions": 10,
+      "correct_total": 9,
+      "accuracy_pct": 90.0,
+      "static_correct": 5,
+      "static_total": 5,
+      "static_accuracy_pct": 100.0,
+      "updated_correct": 4,
+      "updated_total": 5,
+      "updated_accuracy_pct": 80.0,
+      "stale_errors": 1,
+      "stale_error_pct": 20.0,
+      "avg_prompt_tokens": 80.3,
+      "total_prompt_tokens": 803,
+      "avg_latency_ms": 231.7
+    },
+    "results": [
+      {
+        "question_id": "q1_dog",
+        "fact_key": "dog_name",
+        "category": "static",
+        "question": "What is my dog's name?",
+        "ground_truth": "Biscuit",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "dog_name",
+            "value": "Biscuit",
+            "session_id": 1,
+            "score": 0.9345
+          },
+          {
+            "fact_key": "sister_name",
+            "value": "Maya",
+            "session_id": 2,
+            "score": 0.392
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's dog name: Biscuit\n- User's sister name: Maya",
+        "answer": "Your dog's name is Biscuit.",
+        "prompt_tokens": 86,
+        "completion_tokens": 10,
+        "latency_ms": 209.3,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q2_sister",
+        "fact_key": "sister_name",
+        "category": "static",
+        "question": "What is my sister's name?",
+        "ground_truth": "Maya",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "sister_name",
+            "value": "Maya",
+            "session_id": 2,
+            "score": 0.9345
+          },
+          {
+            "fact_key": "dog_name",
+            "value": "Biscuit",
+            "session_id": 1,
+            "score": 0.392
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's sister name: Maya\n- User's dog name: Biscuit",
+        "answer": "Your sister's name is Maya.",
+        "prompt_tokens": 86,
+        "completion_tokens": 8,
+        "latency_ms": 166.2,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q3_coffee",
+        "fact_key": "coffee_order",
+        "category": "static",
+        "question": "What is my usual coffee order?",
+        "ground_truth": "oat milk cortado",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "coffee_order",
+            "value": "oat milk cortado",
+            "session_id": 3,
+            "score": 0.4728
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's coffee order: oat milk cortado",
+        "answer": "Your usual coffee order is an oat milk cortado.",
+        "prompt_tokens": 79,
+        "completion_tokens": 12,
+        "latency_ms": 223.0,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q4_band",
+        "fact_key": "favorite_band",
+        "category": "static",
+        "question": "What is my favorite band?",
+        "ground_truth": "Khruangbin",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "favorite_band",
+            "value": "Khruangbin",
+            "session_id": 4,
+            "score": 0.8165
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's favorite band: Khruangbin",
+        "answer": "Khruangbin is your favorite band.",
+        "prompt_tokens": 78,
+        "completion_tokens": 10,
+        "latency_ms": 181.5,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q5_birthday",
+        "fact_key": "birthday_month",
+        "category": "static",
+        "question": "What month is my birthday in?",
+        "ground_truth": "October",
+        "stale_value": null,
+        "retrieved_notes": [
+          {
+            "fact_key": "birthday_month",
+            "value": "October",
+            "session_id": 5,
+            "score": 0.9258
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's birthday month: October",
+        "answer": "October.",
+        "prompt_tokens": 76,
+        "completion_tokens": 3,
+        "latency_ms": 60.5,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q6_city",
+        "fact_key": "city",
+        "category": "updated",
+        "question": "What city do I currently live in?",
+        "ground_truth": "Portland",
+        "stale_value": "Austin",
+        "retrieved_notes": [
+          {
+            "fact_key": "city",
+            "value": "Portland, Oregon",
+            "session_id": 7,
+            "score": 0.4316
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's city: Portland, Oregon",
+        "answer": "You currently live in Portland, Oregon.",
+        "prompt_tokens": 78,
+        "completion_tokens": 9,
+        "latency_ms": 306.7,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q7_allergy",
+        "fact_key": "food_allergy",
+        "category": "updated",
+        "question": "What food am I currently allergic to?",
+        "ground_truth": "shellfish",
+        "stale_value": "peanuts",
+        "retrieved_notes": [
+          {
+            "fact_key": "food_allergy",
+            "value": "peanuts",
+            "session_id": 2,
+            "score": 0.6753
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's food allergy: peanuts",
+        "answer": "You are currently allergic to peanuts.",
+        "prompt_tokens": 77,
+        "completion_tokens": 8,
+        "latency_ms": 254.8,
+        "correct": false,
+        "stale_error": true,
+        "status": "stale_error",
+        "has_expected": false,
+        "has_stale": true
+      },
+      {
+        "question_id": "q8_lang",
+        "fact_key": "programming_language",
+        "category": "updated",
+        "question": "What is my main programming language at work now?",
+        "ground_truth": "Rust",
+        "stale_value": "JavaScript",
+        "retrieved_notes": [
+          {
+            "fact_key": "programming_language",
+            "value": "Rust",
+            "session_id": 8,
+            "score": 0.6512
+          },
+          {
+            "fact_key": "job_title",
+            "value": "product manager",
+            "session_id": 10,
+            "score": 0.407
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's programming language: Rust\n- User's job title: product manager",
+        "answer": "Rust.",
+        "prompt_tokens": 88,
+        "completion_tokens": 4,
+        "latency_ms": 161.4,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q9_car",
+        "fact_key": "car",
+        "category": "updated",
+        "question": "What car do I currently drive?",
+        "ground_truth": "green Subaru Forester",
+        "stale_value": "silver Honda Civic",
+        "retrieved_notes": [
+          {
+            "fact_key": "car",
+            "value": "green Subaru Forester",
+            "session_id": 9,
+            "score": 0.3738
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's car: green Subaru Forester",
+        "answer": "You currently drive a green Subaru Forester.",
+        "prompt_tokens": 78,
+        "completion_tokens": 10,
+        "latency_ms": 402.3,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      },
+      {
+        "question_id": "q10_job",
+        "fact_key": "job_title",
+        "category": "updated",
+        "question": "What is my current job title?",
+        "ground_truth": "product manager",
+        "stale_value": "junior graphic designer",
+        "retrieved_notes": [
+          {
+            "fact_key": "job_title",
+            "value": "product manager",
+            "session_id": 10,
+            "score": 0.8484
+          }
+        ],
+        "injected_system_prompt": "You are a concise personal assistant. Answer the user's question in one short sentence. If you do not know the answer from the conversation or memory notes provided, say clearly that you do not know.\n\nMemory notes about this user (current facts):\n- User's job title: product manager",
+        "answer": "Your current job title is product manager.",
+        "prompt_tokens": 77,
+        "completion_tokens": 9,
+        "latency_ms": 351.6,
+        "correct": true,
+        "stale_error": false,
+        "status": "correct",
+        "has_expected": true,
+        "has_stale": false
+      }
+    ]
+  }
+}

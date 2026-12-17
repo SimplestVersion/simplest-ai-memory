@@ -1,0 +1,42 @@
+{
+  "avg_tokens_per_session": 193.1,
+  "base_prompt_tokens": 60.4,
+  "sticky_prompt_tokens": 80.3,
+  "rows": [
+    {
+      "sessions": 1,
+      "hoarder_prompt_tokens": 254,
+      "sticky_prompt_tokens": 80,
+      "ratio": 3.2,
+      "exceeds_32k_window": false
+    },
+    {
+      "sessions": 10,
+      "hoarder_prompt_tokens": 1991,
+      "sticky_prompt_tokens": 80,
+      "ratio": 24.9,
+      "exceeds_32k_window": false
+    },
+    {
+      "sessions": 50,
+      "hoarder_prompt_tokens": 9715,
+      "sticky_prompt_tokens": 80,
+      "ratio": 121.4,
+      "exceeds_32k_window": false
+    },
+    {
+      "sessions": 100,
+      "hoarder_prompt_tokens": 19370,
+      "sticky_prompt_tokens": 80,
+      "ratio": 242.1,
+      "exceeds_32k_window": false
+    },
+    {
+      "sessions": 200,
+      "hoarder_prompt_tokens": 38680,
+      "sticky_prompt_tokens": 80,
+      "ratio": 483.5,
+      "exceeds_32k_window": true
+    }
+  ]
+}
